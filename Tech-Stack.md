@@ -11,4 +11,4 @@ We build our website using [MkDocs](https://www.mkdocs.org) and we use the [MkDo
 Since we are using [GitHub Pages](https://pages.github.com), we can automatically get to our website at two locations:
 
 * [http://swerverobotics.github.io](http://swerverobotics.github.io)
-* [http://dev.swerverobotics.orf](http://dev.swerverobotics.org)
+* [http://dev.swerverobotics.org](http://dev.swerverobotics.org)
