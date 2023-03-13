@@ -2,6 +2,28 @@
 
 Welcome to our website wiki. We use this to communicate our processes and communication protocols for working on our website.
 
+## Contacts & Permissions
+
+We maintain permissions for the website via GitHub Teams as follows:
+
+* [Website Editors](https://github.com/orgs/SwerveRobotics/teams/website-editors)
+  * Create Branches
+  * Review Pull Requests
+  * Create Issues & work on them in the Website project
+* [Website Maintainers](https://github.com/orgs/SwerveRobotics/teams/website-maintainers)
+  * Everything Website Editors can do
+  * Merge Pull Requests
+* [Website Reviewers - Content]
+  * Assigned to review website content - text, images, etc
+  * Maintained based on contents of the CODEOWNERS file
+* [Website Reviewers - Technical]
+  * Assigned to review technical aspects of the website
+  * Maintained based on contents of the CODEOWNERS file
+
+## Processes
+
+
+
 ## Tech Stack
 
 ### GitHub Pages
