@@ -4,7 +4,7 @@ Welcome to our website wiki. We use this to communicate our processes and commun
 
 ## Resources
 
-* [Contacts and Website Permissions](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Contacts-and-Website-Permissions)
-* [Tech Stack](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Tech-Stack)
-* [Website Processes](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Website-Processes)
-* [Team Meetings](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Website-Team-Meetings)
+* [Contacts and Website Permissions](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Contacts-and-Website-Permissions): Website permissions and links to teams. All permissions are managed through team memberships.
+* [Tech Stack](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Tech-Stack): what tech we use and why
+* [Website Processes](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Website-Processes): submitting PRs, reviewing PRs, creating tickets, etc.
+* [Team Meetings](https://github.com/SwerveRobotics/swerverobotics.github.io/wiki/Website-Team-Meetings): meeting cadence and agenda templates
