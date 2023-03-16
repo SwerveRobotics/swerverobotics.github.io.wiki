@@ -11,8 +11,8 @@ _NOTE: Whenever possible, we need to link to existing GitHub documentation rathe
 
 We currently only have one issue type but we are differentiating between two actions:
 
-* Task: action that results in a pull request with changes
-* Spike: question that has no changes to the site but answers the question and often leads to new tasks being created
+* **Task**: action that results in a pull request with changes
+* **Spike**: question that has no changes to the site but answers the question and often leads to new tasks being created
 
 ## Branching Process
 
