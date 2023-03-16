@@ -8,7 +8,4 @@ We build our website using [MkDocs](https://www.mkdocs.org) and we use the [MkDo
 
 # Domain
 
-Since we are using [GitHub Pages](https://pages.github.com), we can automatically get to our website at two locations:
-
-* [http://swerverobotics.github.io](http://swerverobotics.github.io)
-* [http://dev.swerverobotics.org](http://dev.swerverobotics.org)
+Since we are using [GitHub Pages](https://pages.github.com), we automatically get to our website at [http://swerverobotics.github.io](http://swerverobotics.github.io). In addition, we have a subdomain from our domain registrar [DreamHost](http://dreamhost.com) set up at [http://dev.swerverobotics.org](http://dev.swerverobotics.org).
